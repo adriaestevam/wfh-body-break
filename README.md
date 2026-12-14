@@ -51,9 +51,3 @@ secs('side-plank', 60, EACH)      // 60 s total, beep at 30 s to switch
 Add an entry to `EXERCISES` in `js/exercises.js`. Poses use absolute angles
 (0 = down, 90 = forward, 180 = up, -90 = back) or IK targets for hands/feet; see
 the header of `js/figure.js`.
-
-## Deploy to GitHub Pages
-
-1. Push this folder to a GitHub repository.
-2. Repository → **Settings → Pages** → Source: *Deploy from a branch*, branch `main`, folder `/ (root)`.
-3. It will be live at `https://<user>.github.io/<repo>/`.
